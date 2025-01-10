@@ -7,7 +7,7 @@
     "./*": "./src/*.ts"
   },
   "scripts": {
-    "start": "bun ./src/index.ts"
+    "start": "node init && bun ./src/index.ts"
   },
   "dependencies": {
     "@clack/prompts": "0.7.0"

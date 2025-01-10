@@ -5,8 +5,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch"
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch"
   },
   "exports": {
     ".": {

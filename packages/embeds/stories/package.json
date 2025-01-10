@@ -2,8 +2,8 @@
   "name": "stories",
   "type": "module",
   "scripts": {
-    "dev": "ladle serve -p 3006",
-    "build": "ladle build"
+    "dev": "node init && ladle serve -p 3006",
+    "build": "node init && ladle build"
   },
   "dependencies": {
     "@ladle/react": "4.1.2",
