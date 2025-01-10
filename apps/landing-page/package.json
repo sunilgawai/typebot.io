@@ -1,9 +1,9 @@
 {
   "name": "landing-page",
   "scripts": {
-    "dev": "dotenv -e ./.env -e ../../.env -- next dev -p 3003",
-    "start": "dotenv -e ./.env -e ../../.env -- next start",
-    "build": "dotenv -e ./.env -e ../../.env -- next build",
+    "dev": "node init && dotenv -e ./.env -e ../../.env -- next dev -p 3003",
+    "start": "node init && dotenv -e ./.env -e ../../.env -- next start",
+    "build": "node init && dotenv -e ./.env -e ../../.env -- next build",
     "analyze": "cross-env ANALYZE=true next build",
     "clean": "git clean -xdf .next .turbo node_modules",
     "lint": "biome lint",

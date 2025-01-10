@@ -102,5 +102,4 @@ export default process.env.SENTRY_DSN
       widenClientFileUpload: true,
       hideSourceMaps: true,
       disableLogger: true,
-    })
-  : nextConfig;
+    });

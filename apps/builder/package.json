@@ -2,9 +2,9 @@
   "name": "builder",
   "private": true,
   "scripts": {
-    "dev": "dotenv -e ./.env -e ../../.env -- next dev -p 3000",
-    "build": "dotenv -e ./.env -e ../../.env -- next build",
-    "start": "dotenv -e ./.env -e ../../.env -- next start",
+    "dev": "node init && dotenv -e ./.env -e ../../.env -- next dev -p 3000",
+    "build": "node init && dotenv -e ./.env -e ../../.env -- next build",
+    "start": "node init && dotenv -e ./.env -e ../../.env -- next start",
     "test": "dotenv -e ./.env -e ../../.env -- playwright test",
     "test:show-report": "playwright show-report src/test/reporters",
     "test:ui": "dotenv -e ./.env -e ../../.env -- playwright test --ui"

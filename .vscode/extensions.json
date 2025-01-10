@@ -1,8 +1,7 @@
 {
-  "recommendations": [
-    "bradlc.vscode-tailwindcss",
-    "unifiedjs.vscode-mdx",
-    "Prisma.prisma",
-    "biomejs.biome"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
